@@ -1,0 +1,25 @@
+name: Update Zaha formula
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: update-zaha-formula
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/update-zaha.py
+      - name: Publish formula changes
+        run: |
+          git add Formula/zaha.rb
+          if git diff --cached --quiet; then exit 0; fi
+          ruby -c Formula/zaha.rb
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update Zaha CLI formula'
+          git pull --rebase
+          git push
