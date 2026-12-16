@@ -1,17 +1,17 @@
 class Aw < Formula
-  desc "Isolated workspaces for AI agents, with a tmux-based live dashboard"
+  desc "Isolated AI agent workspaces with a Rex or tmux dashboard"
   homepage "https://github.com/xorvo/aw"
-  version "1.20.1"
+  version "2.0.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/xorvo/aw/releases/download/v1.20.1/aw-v1.20.1-aarch64-apple-darwin.tar.gz"
-      sha256 "cd4b52686f08733dde3beb69ada4a67e56f859b662a8965d9e5cb8f4f4e50250"
+      url "https://github.com/xorvo/aw/releases/download/v2.0.0/aw-v2.0.0-aarch64-apple-darwin.tar.gz"
+      sha256 "305a58e0a36f362e65bca5747538f70afdafa692d9e7aba3b04a21f94b66cae7"
     end
     on_intel do
-      url "https://github.com/xorvo/aw/releases/download/v1.20.1/aw-v1.20.1-x86_64-apple-darwin.tar.gz"
-      sha256 "3e1be3c49de69ef472e2d831079772d8449d3d533c897f8c366f811fa42fdad9"
+      url "https://github.com/xorvo/aw/releases/download/v2.0.0/aw-v2.0.0-x86_64-apple-darwin.tar.gz"
+      sha256 "8c446496045be8277087b9547c751302b05e79e3cb128358c14dbae303e4bd58"
     end
   end
 
@@ -25,8 +25,10 @@ class Aw < Formula
 
   def caveats
     <<~EOS
+      Moving from tmux to Rex? Keep tmux open and run aw migrate --dry-run.
+
       Get started:
-        aw install all      # shell hook + agent hooks + tmux bindings
+        aw install all      # shell and agent hooks, Rex or tmux bindings
         aw edit-config      # configure your repos / local files
         aw init             # materialize the default base
         aw create my-task   # create a workspace
