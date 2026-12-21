@@ -1,17 +1,17 @@
 class Aw < Formula
   desc "Isolated AI agent workspaces with a Rex or tmux dashboard"
   homepage "https://github.com/xorvo/aw"
-  version "2.2.0"
+  version "2.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/xorvo/aw/releases/download/v2.2.0/aw-v2.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a70b2bc748b02ea002526b1569af105c20fb84ba81a58170b31d0394824f1aa4"
+      url "https://github.com/xorvo/aw/releases/download/v2.3.0/aw-v2.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "87077aa4b7670a6e821e039ea139d3c015d81ecd51dcea7085a2dcf45dd7ad41"
     end
     on_intel do
-      url "https://github.com/xorvo/aw/releases/download/v2.2.0/aw-v2.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "43772494653953e79c2f0f2532391a7a80c42babf171316aa79e0448f82e3765"
+      url "https://github.com/xorvo/aw/releases/download/v2.3.0/aw-v2.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4f6e006807d2eacefe66b27985554b376c35ed310bfa8e9d2b2ef4794eea678a"
     end
   end
 
