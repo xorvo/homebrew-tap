@@ -1,17 +1,17 @@
 class Aw < Formula
   desc "Isolated AI agent workspaces with a Rex or tmux dashboard"
   homepage "https://github.com/xorvo/aw"
-  version "2.4.0"
+  version "2.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/xorvo/aw/releases/download/v2.4.0/aw-v2.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "5fdb8a8dae72e18f3d132e24090e8b234d2ee0a8d72bbe0e57d2b91f7ac59d1a"
+      url "https://github.com/xorvo/aw/releases/download/v2.5.0/aw-v2.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "2cbee7a3ccd961e815c6cb3a2af17656dee29fc55d4606bff8dfe998c43adf9a"
     end
     on_intel do
-      url "https://github.com/xorvo/aw/releases/download/v2.4.0/aw-v2.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "a74bb05f39416fe0e98cda0aaa4c74bdbaed8bdaa8efa67fe316ea7044262026"
+      url "https://github.com/xorvo/aw/releases/download/v2.5.0/aw-v2.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9ac8de7782a125a5448ef931fa545d5be27f254a495ea85725fe3e7ff6cfc300"
     end
   end
 
@@ -34,8 +34,8 @@ class Aw < Formula
         aw create my-task   # create a workspace
         aw dash             # open the agent dashboard
 
-      Upgrade later: `brew upgrade aw` — or use the built-in
-      `aw self update` which fetches the same release tarballs.
+      Run aw install all once. After brew upgrade aw, opening a workspace
+      refreshes managed integrations and checks for newly installed agents.
     EOS
   end
 
