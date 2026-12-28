@@ -1,8 +1,8 @@
 class Cheers < Formula
   desc "Delightful macOS notification tool"
   homepage "https://github.com/xorvo/cheers"
-  url "https://github.com/xorvo/cheers/archive/refs/tags/v3.3.0.tar.gz"
-  sha256 "9bbbacc375df39f725d6abe0b5a1fb1e2f843317f6f724b61526fcd2169c466d"
+  url "https://github.com/xorvo/cheers/archive/refs/tags/v3.3.1.tar.gz"
+  sha256 "f262a6389e771c8963d2e738fde68e9515902bd4a49546f51759b36c430fa759"
   license "MIT"
 
   def install
